@@ -1,0 +1,143 @@
+﻿<!-- ============================================
+  index.ejs — 首页模板
+  <%%- include() %> 是 EJS 的组件引入语法
+  ============================================ -->
+<%- include('partials/header') %>
+
+<!-- ===== Hero ===== -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h1>用技术<span>驱动未来</span></h1>
+    <p>星辰科技致力于为企业提供领先的数字化转型解决方案，帮助客户在 AI 时代抢占先机。</p>
+    <a href="#products" class="cta">了解产品</a>
+    <a href="#contact" class="cta-secondary">联系我们</a>
+  </div>
+</section>
+
+<!-- ===== 关于我们 ===== -->
+<section class="about" id="about">
+  <div class="section-inner">
+    <div class="section-label reveal">关于我们</div>
+    <div class="about-grid">
+      <div class="reveal">
+        <h2 class="section-title" style="margin-bottom:20px;">以技术创新为核心，深耕行业数字化</h2>
+        <p class="section-desc" style="max-width:100%;">星辰科技成立于 2020 年，汇聚来自互联网、金融、制造等领域的顶尖工程师与产品专家。我们专注为企业客户打造可落地的数字化产品与服务，覆盖智能运维、数据中台、企业级 AI 应用等关键场景。</p>
+        <div class="about-stat">
+          <div><h3><span class="counter" data-target="200" data-suffix="+">0+</span></h3><p>服务客户</p></div>
+          <div><h3><span class="counter" data-target="50" data-suffix="+">0+</span></h3><p>技术专利</p></div>
+          <div><h3><span class="counter" data-target="99" data-suffix=".9%">0.9%</span></h3><p>系统可用率</p></div>
+        </div>
+      </div>
+      <div class="about-image reveal" style="background: linear-gradient(135deg, #0d2b2b, #1a3a3a, #0a1620); display: flex; align-items: center; justify-content: center;">
+        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.25)" stroke-width="1.5">
+          <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4-4v2"/>
+          <circle cx="9" cy="7" r="4"/>
+          <path d="M23 21v-2a4 4 0 00-3-3.87"/>
+          <path d="M16 3.13a4 4 0 010 7.75"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 产品与服务 ===== -->
+<section id="products">
+  <div class="section-inner">
+    <div class="section-label reveal">产品与服务</div>
+    <h2 class="section-title reveal">全栈数字化解决方案</h2>
+    <p class="section-desc reveal">覆盖企业数字化转型的核心链路，从基础设施到业务智能，一站式交付。</p>
+    <div class="products-grid">
+      <div class="product-card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+        <h3>智能运维平台</h3>
+        <p>基于 AIOps 的全栈监控与自动化运维系统，实时告警、根因分析、自愈联动，保障业务连续性。</p>
+      </div>
+      <div class="product-card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg></div>
+        <h3>数据中台</h3>
+        <p>统一数据资产管理与管理，打通数据孤岛，构建可复用数据服务，加速业务决策。</p>
+      </div>
+      <div class="product-card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+        <h3>AI 应用引擎</h3>
+        <p>大模型驱动的企业级 AI 应用开发平台，低代码构建智能助手、知识库与自动化工作流。</p>
+      </div>
+      <div class="product-card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <h3>安全合规</h3>
+        <p>覆盖等保合规、数据安全、零信任架构的全方位安全解决方案，为数字化保驾护航。</p>
+      </div>
+      <div class="product-card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="3"/><line x1="2" y1="8" x2="22" y2="8"/></svg></div>
+        <h3>低代码平台</h3>
+        <p>可视化拖拽式应用搭建，支持复杂业务逻辑编排，大幅缩短企业应用交付周期。</p>
+      </div>
+      <div class="product-card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg></div>
+        <h3>技术咨询</h3>
+        <p>资深架构师团队提供数字化转型规划、技术选型与架构设计咨询服务。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 联系我们 ===== -->
+<section class="contact" id="contact">
+  <div class="section-inner">
+    <div class="section-label reveal">联系我们</div>
+    <h2 class="section-title reveal">开启您的数字化转型之旅</h2>
+    <p class="section-desc reveal">无论您处于数字化的哪个阶段，我们的专家团队都愿意与您深入交流。</p>
+    <form class="contact-form reveal" id="contactForm" novalidate>
+      <div class="form-group">
+        <label for="name">姓名 *</label>
+        <input type="text" id="name" name="name" placeholder="请输入您的姓名" required>
+        <span class="error-msg"></span>
+      </div>
+      <div class="form-group">
+        <label for="email">邮箱 *</label>
+        <input type="email" id="email" name="email" placeholder="请输入您的邮箱" required>
+        <span class="error-msg"></span>
+      </div>
+      <div class="form-group">
+        <label for="company">公司名称</label>
+        <input type="text" id="company" name="company" placeholder="请输入您的公司名称">
+      </div>
+      <div class="form-group">
+        <label for="phone">手机号码</label>
+        <input type="tel" id="phone" name="phone" placeholder="请输入您的手机号码">
+        <span class="error-msg"></span>
+      </div>
+      <div class="form-group">
+        <label for="interest">关注方向 *</label>
+        <select id="interest" name="interest" required>
+          <option value="">请选择</option>
+          <option value="aiops">智能运维</option>
+          <option value="data">数据中台</option>
+          <option value="ai">AI 应用</option>
+          <option value="security">安全合规</option>
+          <option value="lowcode">低代码平台</option>
+          <option value="consulting">技术咨询</option>
+          <option value="other">其他</option>
+        </select>
+        <span class="error-msg"></span>
+      </div>
+      <div class="form-group">
+        <label for="message">留言</label>
+        <textarea id="message" name="message" placeholder="请描述您的需求或问题..."></textarea>
+      </div>
+      <button type="submit" class="form-submit">提交咨询</button>
+    </form>
+    <div class="form-success" id="formSuccess">
+      <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="2" style="margin:0 auto 16px;">
+        <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/>
+        <polyline points="22 4 12 14.01 9 11.01"/>
+      </svg>
+      <h3>感谢您的咨询！</h3>
+      <p>我们的团队将在 24 小时内与您联系。</p>
+    </div>
+  </div>
+</section>
+
+<%- include('partials/footer') %>

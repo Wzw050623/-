@@ -1,0 +1,27 @@
+﻿{
+  "name": "my-company",
+  "version": "1.0.0",
+  "description": "星景科技企业官方网站，展示公司介绍、产品服务与联系方式。",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Wzw050623/-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Wzw050623/-/issues"
+  },
+  "homepage": "https://github.com/Wzw050623/-#readme",
+  "dependencies": {
+    "ejs": "^6.0.1",
+    "express": "^5.2.1"
+  }
+}

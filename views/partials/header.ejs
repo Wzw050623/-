@@ -1,0 +1,38 @@
+﻿<!-- ============================================
+  header.ejs — 页面公用头部
+  包含：文档声明、meta标签、CSS引用、导航栏
+  通过 <%%- include('partials/header') %> 引入
+  ============================================ -->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="星辰科技 — 用技术驱动未来，为企业提供领先的数字化转型解决方案">
+  <!-- 使用 EJS 变量 <%= title %>，由后端传入 -->
+  <title><%= title %></title>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="logo">星辰科技</div>
+    <nav>
+      <a href="#home">首页</a>
+      <a href="#about">关于我们</a>
+      <a href="#products">产品</a>
+      <a href="#contact">联系</a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="菜单">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- 移动端导航 -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#home">首页</a>
+    <a href="#about">关于我们</a>
+    <a href="#products">产品与服务</a>
+    <a href="#contact">联系我们</a>
+  </div>
